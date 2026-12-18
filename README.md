@@ -25,6 +25,12 @@ Copy the `GiddyUp` directory into `_forever_/Interface/AddOns/`. Check that the 
 
 If a cast is interrupted or you dismount automatically, **Shift-click the action-bar macro** outside combat to restore your regular gear. The macro cannot change trinkets in combat. After changing equipment, open settings and save again to refresh the macro.
 
+## Screenshots
+
+| Configure both trinket slots | Choose a mount from your collection |
+| --- | --- |
+| [![Riding and regular trinkets assigned to slots 13 and 14](docs/screenshots/both-slots.png)](docs/screenshots/both-slots.png) | [![Collection dropdown open with Black Skeletal Horse selected](docs/screenshots/mount-collection.png)](docs/screenshots/mount-collection.png) |
+
 ## Contributing
 
 Open a pull request from your fork against `main`. GitHub runs the Lua tests and builds the addon without release credentials. Changes require review by @Predian. New code changes dismiss earlier approvals.
