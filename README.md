@@ -2,6 +2,8 @@
 
 # Giddy Up!
 
+[Giddy Up! on CurseForge](https://www.curseforge.com/wow/addons/giddy-up)
+
 A World of Warcraft Forever addon by **Predian**. One character macro equips your riding trinkets and summons your mount. Press it again to dismount and restore your usual gear.
 
 ## Install
