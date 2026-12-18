@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Giddy Up!
+## Author: Predian
+## X-License: MIT
+## X-Website: https://github.com/Predian/GiddyUp
+## Notes: Configure a riding trinket, regular trinket and mount with /giddyup.
+## IconTexture: Interface\AddOns\GiddyUp\Logo
+## Version: 1.4.3
+## SavedVariablesPerCharacter: GiddyUpDB, GiddyUpAngle
+
+GiddyUp.lua
