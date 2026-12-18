@@ -5,6 +5,7 @@
 [![CurseForge downloads](https://img.shields.io/curseforge/dt/1884359?logo=curseforge&label=CurseForge%20downloads&color=F16436)](https://www.curseforge.com/wow/addons/giddy-up)
 [![Latest version](https://img.shields.io/github/v/tag/Predian/GiddyUp?label=latest%20version&sort=semver&color=007ec6)](https://github.com/Predian/GiddyUp/tags)
 [![Build status](https://img.shields.io/github/actions/workflow/status/Predian/GiddyUp/checks.yml?branch=main&event=push&label=build&logo=githubactions)](https://github.com/Predian/GiddyUp/actions/workflows/checks.yml)
+[![Security scan](https://img.shields.io/github/actions/workflow/status/Predian/GiddyUp/secret-scan.yml?branch=main&event=push&label=security%20scan&logo=githubactions)](https://github.com/Predian/GiddyUp/actions/workflows/secret-scan.yml)
 
 [Giddy Up! on CurseForge](https://www.curseforge.com/wow/addons/giddy-up)
 
