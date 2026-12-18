@@ -27,7 +27,7 @@ Report bugs in [GitHub Issues](https://github.com/Predian/GiddyUp/issues). Inclu
 
 ## Contributing
 
-Open a pull request from your fork against `main`. GitHub runs the Lua tests and builds the addon without release credentials. Changes require review by @Predian. New code changes dismiss earlier approvals. Predian can still push directly as the repository owner.
+Open a pull request from your fork against `main`. GitHub runs the Lua tests and builds the addon without release credentials. Changes require review by @Predian. New code changes dismiss earlier approvals.
 
 ## CurseForge releases
 
