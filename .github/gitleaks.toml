@@ -1,0 +1,22 @@
+title = "Giddy Up! credential protection"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "curseforge-upload-token"
+description = "CurseForge upload credential"
+regex = '''(?i)(?:curseforge[_-]?(?:api[_-]?)?(?:key|token)|cf_api_key|x-api-token)["'\s]{0,8}[:=]["'\s]{0,8}([a-z0-9_-]{32,64})\b'''
+secretGroup = 1
+
+[[rules]]
+id = "embedded-connection-password"
+description = "Password in a connection URL"
+regex = '''(?i)(?:https?|postgres(?:ql)?|mysql|mongodb(?:\+srv)?|redis[s]?)://[^\s/:@]+:([^\s/@]{6,})@'''
+secretGroup = 1
+
+[[rules]]
+id = "literal-credential"
+description = "Literal password, API key or client secret"
+regex = '''(?i)\b(?:password|passwd|client[_-]?secret|api[_-]?key|access[_-]?token|auth[_-]?token)["'\s]{0,8}[:=]["'\s]{0,8}([a-z0-9_./+=!@#%-]{12,})'''
+secretGroup = 1
