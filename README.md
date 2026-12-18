@@ -23,14 +23,6 @@ Copy the `GiddyUp` directory into `_forever_/Interface/AddOns/`. Check that the 
 
 If a cast is interrupted or you dismount automatically, **Shift-click the action-bar macro** outside combat to restore your regular gear. The macro cannot change trinkets in combat. After changing equipment, open settings and save again to refresh the macro.
 
-## Development
-
-Run `lua tests.lua` from the repository root with Lua 5.3 or newer. The tests simulate WoW APIs. Use the [in-game checklist](Release-checklist.md) to verify client behaviour.
-
-Run `./package.ps1` in PowerShell to build a versioned ZIP containing the addon and license. The version comes from the TOC. See the [CurseForge listing and changelog](CurseForge.md).
-
-Report bugs in [GitHub Issues](https://github.com/Predian/GiddyUp/issues). Include the addon version, game version and steps to reproduce.
-
 ## Contributing
 
 Open a pull request from your fork against `main`. GitHub runs the Lua tests and builds the addon without release credentials. Changes require review by @Predian. New code changes dismiss earlier approvals.
