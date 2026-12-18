@@ -25,6 +25,10 @@ Run `./package.ps1` in PowerShell to build a versioned ZIP containing the addon 
 
 Report bugs in [GitHub Issues](https://github.com/Predian/GiddyUp/issues). Include the addon version, game version and steps to reproduce.
 
+## Contributing
+
+Open a pull request from your fork against `main`. GitHub runs the Lua tests and builds the addon without release credentials. Changes require review by @Predian. New code changes dismiss earlier approvals. Predian can still push directly as the repository owner.
+
 ## CurseForge releases
 
 The [release workflow](https://github.com/Predian/GiddyUp/actions/workflows/curseforge.yml) runs the Lua tests, builds the ZIP and checks the Forever version with CurseForge. **Run workflow** performs a preflight without uploading. Only a new stable version tag pushed to this repository triggers an upload.
