@@ -1,0 +1,38 @@
+name: CurseForge release
+
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+']
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: curseforge-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.repository == 'Predian/GiddyUp'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Run the simulated WoW tests
+        run: |
+          if ! command -v lua5.4 >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y lua5.4
+          fi
+          lua5.4 tests.lua
+      - name: Build distribution
+        shell: pwsh
+        run: ./package.ps1
+      - name: Verify CurseForge access and submit only new version tags
+        shell: pwsh
+        env:
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+        run: ./.github/curseforge.ps1

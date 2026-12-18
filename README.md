@@ -25,6 +25,16 @@ Run `./package.ps1` in PowerShell to build a versioned ZIP containing the addon 
 
 Report bugs in [GitHub Issues](https://github.com/Predian/GiddyUp/issues). Include the addon version, game version and steps to reproduce.
 
+## CurseForge releases
+
+The [release workflow](https://github.com/Predian/GiddyUp/actions/workflows/curseforge.yml) runs the Lua tests, builds the ZIP and checks the Forever version with CurseForge. **Run workflow** performs a preflight without uploading. Only a new stable version tag pushed to this repository triggers an upload.
+
+1. Update the version in `GiddyUp/GiddyUp.toc` and add a matching `## Changelog for X.Y.Z` section to `CurseForge.md`. If the client interface changes, update the game version and interface check in `.github/curseforge.ps1` together.
+2. Push the reviewed changes to main and run the preflight. Complete the in-game checks.
+3. Tag that commit with `git tag vX.Y.Z` and push the tag with `git push origin vX.Y.Z`, substituting the new version. CurseForge publishes the release after approval.
+
+The repository secret `CURSEFORGE_TOKEN` authenticates uploads to project 1884359. Keep CurseForge's separate automatic packager off. Version 1.4.3 was submitted manually. To prevent duplicate submissions, check the [Files dashboard](https://authors.curseforge.com/#/projects/1884359/files) after any failure. A rerun of a tag job will not re-upload.
+
 ## License
 
 [MIT](LICENSE) © 2026 Predian
